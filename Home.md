@@ -2,6 +2,8 @@ Welcome to the VSMR-FrontEnd wiki!✨
 
 
 # 📸 VSMR 🎶
+<img src="https://github.com/tun111-jun/VSMR/assets/101571762/606baca6-d14c-4d96-8553-a29c9bf536fc" width="200"/>
+<br/>
 *Department of Software, Gachon University, Undergraduate Project (2022-03 ~ 2023-06)*
 
 VSMR means *Visual Sentiment based Music Recommendation*
