@@ -21,6 +21,10 @@ To see the **Model** of our project, Click [Here]()
   - Firebase 
   - Youtube Player API
 
+## Overall Architecture
+> <img src="https://github.com/tun111-jun/VSMR/assets/101571762/2fd71784-9299-46e0-aa72-54b5dbb11783"/>
+
+
 ## User Guide📚
 **1.  Home**
 > <img src ="https://github.com/tun111-jun/VSMR/assets/101571762/d68336f7-00bb-4b5e-a575-e7fa3cb3e8f4" width="20%" height="20%"/>
