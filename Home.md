@@ -6,7 +6,7 @@ Welcome to the VSMR-FrontEnd wiki!✨
 
 VSMR means *Visual Sentiment based Music Recommendation*
 
-## Introduction
+## Introduction 💡
  A service that recommends music that matches the image based on emotions extracted from the image.
 
 The ***V-A emotion model*** is used to represent the emotions of pictures and music in two-dimensional coordinate values, and recommends music with coordinate values similar to those added by the user.
@@ -16,13 +16,9 @@ This repository relates to the development of **Android Application** for the 'V
 
 To see the **Model** of our project, Click [Here]()
 
-## Using
-  - Android Studio
-  - Firebase 
-  - Youtube Player API
 
-## Overall Architecture
-> <img src="https://github.com/tun111-jun/VSMR/assets/101571762/2fd71784-9299-46e0-aa72-54b5dbb11783"/>
+## Overall Architecture 🛠
+<img src="https://github.com/tun111-jun/VSMR/assets/101571762/2fd71784-9299-46e0-aa72-54b5dbb11783"/>
 
 
 ## User Guide📚
@@ -61,9 +57,11 @@ To see the **Model** of our project, Click [Here]()
 <br/>
 
 **6. Music Playist**
-> <img src="https://github.com/tun111-jun/VSMR/assets/101571762/664b362e-8673-4f01-bdc5-a3a461581fd1" width="20%" height="20%"/>
+> <img src="https://github.com/tun111-jun/VSMR/assets/101571762/664b362e-8673-4f01-bdc5-a3a461581fd1" width="20%" height="20%"/> <img src="https://github.com/tun111-jun/VSMR/assets/101571762/86cb1012-3fc5-40c3-9379-bc862bc45055" width="20%" height="20%"/>
 
 - When the user posts a photo and waits for a while, the photo is sent to the server, analyzed, and then a list of music that appears to have a similar emotional aspect is printed on the screen. 
+- User can play all of list by clicking 'Play all' button.
+- After all the songs in the playlist have been played, a pop-up window appears.
 <br/>
 
 **7. Modifiy Playlist**
@@ -71,3 +69,10 @@ To see the **Model** of our project, Click [Here]()
 
 - If the user does not like the recommendation result, user can adjust the recommendation result by clicking the filtering button.
 - The user can set which of the **eight emotions('sad', 'excitement', 'anger', 'amusement', 'awesome', 'contentment', 'disgust', 'fear')** user wants to reveal more through the wheel. 
+
+
+
+## Using
+  - Android Studio
+  - Firebase 
+  - Youtube Player API
