@@ -82,19 +82,26 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 
 ## Manual - Youtube API
 
+
 1. After downloading the jar file through the url below, add the lib dependency to Android Studio.
+
 
 ## https://developers.google.com/youtube/android/player?hl=ko
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/c9235f94-afc6-4fd8-a526-53c499483225)
 
+
 2. Obtain internet permission by adding to AndroidManifest.xml file.
+
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 ```
 
+
 3. Issue an API key through the url below. Check the following process.
 
+
 ## https://console.cloud.google.com/apis/credentials?project=single-kayak-365408
+
 
 - Create user credential
 
@@ -108,19 +115,26 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/1a46290b-1b01-4adf-9b28-161d226a9441)
 
-### For **package name** use your project package name.
 
-### **SHA-1 certificate digital fingerprint** is verified by the method below.
+### For *package name* use your project package name.
+
+### *SHA-1 certificate digital fingerprint* is verified by the method below.
+
 
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/13454079-805f-49b6-a7b2-3c881a7ec1e3)
 
-** Check the console **
+
+**Check the console**
+
 
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/bfbbf67e-9eae-4b4e-b6b0-a575c52d48c9)
 
-** If necessary, save after setting the API call limit **
+
+**If necessary, save after setting the API call limit**
+
 
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/e0595d79-b5bf-4b68-8a0e-2a160d2ccd1c)
+
 
 ## AI API 🫧
 We made an AI API! -> Click [Here](https://github.com/JuHyng/VSMR/tree/main) to use.
