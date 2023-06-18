@@ -1,4 +1,4 @@
-Welcome to the VSMR-FrontEnd wiki!✨
+## Welcome to the VSMR-FrontEnd wiki!✨
 
 
 # 📸 VSMR 🎶
@@ -156,7 +156,7 @@ For <u>*package name*</u> use your project package name.
 
 <br/>
 
-<h2> Now use your <u>API key</u> to enjoy your music! </h2>
+**Now use your <u>API key</u> to enjoy your music!**
 
 <br/>
 
