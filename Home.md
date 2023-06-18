@@ -85,7 +85,9 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 1. After downloading the jar file through the url below, add the lib dependency to Android Studio.  
        
 <br/>
+
 ## https://developers.google.com/youtube/android/player?hl=ko
+
 <br/>
 
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/c9235f94-afc6-4fd8-a526-53c499483225)
@@ -100,6 +102,7 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 <br/>
 
 3. Issue an API key through the url below. Check the following process.
+
 <br/>
 
 ## https://console.cloud.google.com/apis/credentials?project=single-kayak-365408
@@ -107,15 +110,25 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 
 - Create user credential
 <br/>
+
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/99bc28e7-4d64-4105-bc4c-69c2cd5a6a81)
+
 <br/>
+
 - Check your API Key
+
 <br/>
+
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/cf51a092-0843-4758-b458-f4b761c6e03a)
+
 <br/>
+
 - additional settings
+
 <br/>
+
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/1a46290b-1b01-4adf-9b28-161d226a9441)
+
 <br/><br/>
 
 ### For *package name* use your project package name.
@@ -125,18 +138,23 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 <br/><br/>
 
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/13454079-805f-49b6-a7b2-3c881a7ec1e3)
+
 <br/>
 
 **Check the console**
+
 <br/>
 
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/bfbbf67e-9eae-4b4e-b6b0-a575c52d48c9)
+
 <br/>
 
 **If necessary, save after setting the API call limit**
+
 <br/>
 
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/e0595d79-b5bf-4b68-8a0e-2a160d2ccd1c)
+
 <br/>
 
 ## AI API 🫧
