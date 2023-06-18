@@ -81,13 +81,15 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
   - Youtube Player API
 
 ## Manual - Youtube API      
-<br/><br/>
+<br/>
 1. After downloading the jar file through the url below, add the lib dependency to Android Studio.  
        
-<br/><br/>
+<br/>
 ## https://developers.google.com/youtube/android/player?hl=ko
 <br/>
+
 ![image](https://github.com/tun111-jun/VSMR/assets/74485630/c9235f94-afc6-4fd8-a526-53c499483225)
+
 <br/><br/>
 
 2. Obtain internet permission by adding to AndroidManifest.xml file.
@@ -95,7 +97,7 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 ```
-<br/><br/>
+<br/>
 
 3. Issue an API key through the url below. Check the following process.
 <br/>
