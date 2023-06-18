@@ -36,6 +36,7 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 - Users need a **complete email address** to sign up for membership.
 - A password of at least **6 characters** is required.
 - User's account datas are stored in Firebase storage.
+><img width="50%" alt="스크린샷 2023-06-17 오후 7 05 48" src="https://github.com/ShinJunYoung/TuneYourArea/assets/90844568/0259d184-d4a1-45f2-84c8-a7582bcc05f7">
 <br/>
 
 **3. Sign In**
