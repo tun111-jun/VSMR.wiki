@@ -16,7 +16,7 @@ The ***V-A emotion model*** is used to represent the emotions of pictures and mu
 
 This repository relates to the development of **Android Application** for the 'VSMR' service.
 
-To see the **Model** of our project, Click [Here]()
+To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR)
 
 
 ## Overall Architecture 🛠
