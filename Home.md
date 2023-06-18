@@ -157,6 +157,8 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 
 <br/>
 
+<h2> Now use your API key to enjoy your music! </h2>
+
 ## AI API 🫧
 We made an AI API! -> Click [Here](https://github.com/JuHyng/VSMR/tree/main) to use.
 
