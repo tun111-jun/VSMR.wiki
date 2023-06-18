@@ -82,9 +82,8 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 
 ## Manual - Youtube API
 
-1. After downloading the jar file through the url below, add the lib dependency to Android Studio.
-## https://developers.google.com/youtube/android/player?hl=ko
-
+1. After downloading the jar file through the url below, add the lib dependency to Android Studio.<br/>
+[Youtube Player API](https://developers.google.com/youtube/android/player?hl=ko)
 
 2. Obtain internet permission by adding to AndroidManifest.xml file.
 ```
@@ -92,7 +91,7 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 ```
 
 ## AI API 🫧
-We made an AI API! -> Click [Here](https://github.com/JuHyng/VSMR/tree/main) to use.
+We made an AI API! -> Click [Here](https://github.com/JuHyng/VSMR/wiki) to use.
 
 
 ## Reference 📄
