@@ -80,13 +80,13 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
   - Firebase 
   - Youtube Player API
 
-## Manual - Youtube API      
-<br/>
+## Manual - Youtube API
+
 1. After downloading the jar file through the url below, add the lib dependency to Android Studio.  
        
 <br/>
 
-## https://developers.google.com/youtube/android/player?hl=ko
+https://developers.google.com/youtube/android/player?hl=ko
 
 <br/>
 
@@ -102,10 +102,9 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 <br/>
 
 3. Issue an API key through the url below. Check the following process.
-
 <br/>
 
-## https://console.cloud.google.com/apis/credentials?project=single-kayak-365408
+https://console.cloud.google.com/apis/credentials?project=single-kayak-365408
 <br/>
 
 - Create user credential
@@ -131,9 +130,9 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 
 <br/><br/>
 
-### For <u>*package name*</u> use your project package name.
+For <u>*package name*</u> use your project package name.
 
-### <u>*SHA-1 certificate digital fingerprint*</u> is verified by the method below.
+<u>*SHA-1 certificate digital fingerprint*</u> is verified by the method below.
 
 <br/><br/>
 
@@ -162,7 +161,7 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 <br/>
 
 ## AI API 🫧
-We made an AI API! -> Click [Here](https://github.com/JuHyng/VSMR/tree/main) to use.
+We made an AI API! -> Click [Here](https://github.com/JuHyng/VSMR/wiki) to use.
 
 
 ## Reference 📄
