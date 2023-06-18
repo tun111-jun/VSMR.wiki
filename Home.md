@@ -131,9 +131,9 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
 
 <br/><br/>
 
-### For *package name* use your project package name.
+### For <u>*package name*</u> use your project package name.
 
-### *SHA-1 certificate digital fingerprint* is verified by the method below.
+### <u>*SHA-1 certificate digital fingerprint*</u> is verified by the method below.
 
 <br/><br/>
 
