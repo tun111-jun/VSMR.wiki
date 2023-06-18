@@ -80,6 +80,17 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
   - Firebase 
   - Youtube Player API
 
+## Manual - Youtube API
+
+1. After downloading the jar file through the url below, add the lib dependency to Android Studio.
+## https://developers.google.com/youtube/android/player?hl=ko
+
+
+2. Obtain internet permission by adding to AndroidManifest.xml file.
+```
+<uses-permission android:name="android.permission.INTERNET" />
+```
+
 ## AI API 🫧
 We made an AI API! -> Click [Here](https://github.com/JuHyng/VSMR/tree/main) to use.
 
