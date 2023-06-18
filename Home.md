@@ -79,6 +79,9 @@ To see the **Model** of our project, Click [Here](https://github.com/JuHyng/VSMR
   - Firebase 
   - Youtube Player API
 
+## AI API 🫧
+We made an AI API! -> Click [Here](https://github.com/JuHyng/VSMR/tree/main) to use.
+
 
 ## Reference 📄
 - 
